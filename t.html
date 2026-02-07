@@ -1,0 +1,100 @@
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>I love you Tania</title>
+<link rel="icon" href="505.png" type="image/png">
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #F2F0EB, #05DF72);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2f4f3e;
+  padding: 1rem;
+}
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 2rem 1.5rem;
+  border-radius: 24px;
+  max-width: 100%;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  animation: fadeIn 1.2s ease;
+}
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0.8rem 0;
+}
+.heart {
+  font-size: 2rem;
+  margin: 1rem 0;
+}
+
+footer {
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  color: #777;
+}
+/* ---------- TABLET ---------- */
+@media (min-width: 768px) {
+  .card {
+    max-width: 420px;
+    padding: 2.5rem 2rem;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  p {
+    font-size: 1.1rem;
+  }
+}
+/* ---------- COMPUTADORA ---------- */
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+}
+/* ---------- ANIMACIÓN ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Te deseo lo mejor hoy y todos los días.</h1>
+    <p>
+      Hay algo en ti que es admirable y encantador:
+      la forma en que te entregás a los estudios y lo mucho que disfrutás hacerlo.
+    </p>
+    <p>
+      Se te nota cuando hablás que es algo que realmente te apasiona,
+      y eso te hace increíble.
+      Verte tan dedicada inspira más de lo que creés.
+    </p>
+    <p>Que tengas un lindo día. Siempre.</p>
+    <p>Y siempre es hoy.</p>
+    <div class="heart">♥️</div>
+    <footer>
+      Con cariño, de alguien que siempre te desea lo mejor.
+    </footer>
+  </div>
+</body>
+</html>
